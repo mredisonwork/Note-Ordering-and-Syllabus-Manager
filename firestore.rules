@@ -1,0 +1,56 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isValidSyllabus(data) {
+      return data.keys().hasAll(['id', 'grade', 'subject', 'topicCode', 'topicName']) &&
+             data.keys().size() == 5 &&
+             data.id is string &&
+             data.grade is string && data.grade.size() <= 64 &&
+             data.subject is string && data.subject.size() <= 128 &&
+             data.topicCode is string && data.topicCode.size() <= 32 &&
+             data.topicName is string && data.topicName.size() <= 256;
+    }
+
+    // Syllabus Collection
+    match /syllabus/{topicId} {
+      allow read: if true;
+      allow write: if isSignedIn();
+    }
+
+    // Teachers Collection
+    match /teachers/{teacherId} {
+      allow read: if true;
+      allow write: if isSignedIn();
+    }
+
+    // Orders Collection
+    match /orders/{orderId} {
+      allow read: if true;
+      allow write: if isSignedIn();
+    }
+
+    // Simulated Emails Collection
+    match /emails/{emailId} {
+      allow read: if true;
+      allow write: if isSignedIn();
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "syllabus": [
+    {
+      "id": "syl-1",
+      "grade": "Y1",
+      "subject": "English",
+      "topicCode": "4.4",
+      "topicName": "Comprehension Exercise 2"
+    },
+    {
+      "id": "syl-2",
+      "grade": "Y1",
+      "subject": "Science",
+      "topicCode": "2.1",
+      "topicName": "Changes in the four seasons"
+    },
+    {
+      "id": "syl-3",
+      "grade": "Y2",
+      "subject": "English",
+      "topicCode": "4.1",
+      "topicName": "Recite by Heart"
+    },
+    {
+      "id": "syl-4",
+      "grade": "Y2",
+      "subject": "Science",
+      "topicCode": "1.1",
+      "topicName": "Habitats"
+    },
+    {
+      "id": "syl-5",
+      "grade": "Y2",
+      "subject": "Maths",
+      "topicCode": "1.0",
+      "topicName": "2D & 3D Shape"
+    },
+    {
+      "id": "syl-6",
+      "grade": "Y3",
+      "subject": "English",
+      "topicCode": "1.7",
+      "topicName": "Noun Phrases"
+    },
+    {
+      "id": "syl-7",
+      "grade": "Y3",
+      "subject": "Science",
+      "topicCode": "1.4",
+      "topicName": "Plants Need Water and the Right Temperature"
+    },
+    {
+      "id": "syl-8",
+      "grade": "Y3",
+      "subject": "Maths",
+      "topicCode": "2.2",
+      "topicName": "Addition – Estimating Addition"
+    },
+    {
+      "id": "syl-9",
+      "grade": "Y3",
+      "subject": "English",
+      "topicCode": "5.8",
+      "topicName": "Read And Understand Fables \"The Lion And The Mouse\""
+    },
+    {
+      "id": "syl-10",
+      "grade": "Y4",
+      "subject": "English",
+      "topicCode": "1.4",
+      "topicName": "Know your Tenses: Relate to Purpose and Structure"
+    },
+    {
+      "id": "syl-11",
+      "grade": "Y4",
+      "subject": "Science",
+      "topicCode": "2.1",
+      "topicName": "Energy Around Us"
+    },
+    {
+      "id": "syl-12",
+      "grade": "Y4",
+      "subject": "Maths",
+      "topicCode": "3.1",
+      "topicName": "Simple Concept of Subtraction"
+    },
+    {
+      "id": "syl-13",
+      "grade": "Y5",
+      "subject": "English",
+      "topicCode": "3.1",
+      "topicName": "Identify Elements of Poetry - Haiku Poems"
+    },
+    {
+      "id": "syl-14",
+      "grade": "Y5",
+      "subject": "Science",
+      "topicCode": "1.1",
+      "topicName": "Flowering and Non-Flowering Plants"
+    },
+    {
+      "id": "syl-15",
+      "grade": "Y5",
+      "subject": "Maths",
+      "topicCode": "2.1",
+      "topicName": "Decimals"
+    },
+    {
+      "id": "syl-16",
+      "grade": "Y6",
+      "subject": "English",
+      "topicCode": "1.5",
+      "topicName": "Passive and Active Voice, Impersonal Speech"
+    },
+    {
+      "id": "syl-17",
+      "grade": "Y6",
+      "subject": "Science",
+      "topicCode": "3.1",
+      "topicName": "Igneous Rocks"
+    },
+    {
+      "id": "syl-18",
+      "grade": "Y6",
+      "subject": "Maths",
+      "topicCode": "10.1",
+      "topicName": "Pie Charts and Graphs"
+    },
+    {
+      "id": "syl-19",
+      "grade": "Y7",
+      "subject": "English",
+      "topicCode": "1.1",
+      "topicName": "Similes and Metaphors"
+    },
+    {
+      "id": "syl-20",
+      "grade": "Y7",
+      "subject": "Science",
+      "topicCode": "Chapter 1",
+      "topicName": "Cell"
+    },
+    {
+      "id": "syl-21",
+      "grade": "Y7",
+      "subject": "Maths",
+      "topicCode": "4.0",
+      "topicName": "Decimals"
+    },
+    {
+      "id": "syl-22",
+      "grade": "Y8",
+      "subject": "English",
+      "topicCode": "1.1",
+      "topicName": "Avoid Common Grammar and Spelling Errors"
+    },
+    {
+      "id": "syl-23",
+      "grade": "Y8",
+      "subject": "Maths",
+      "topicCode": "15.0",
+      "topicName": "Equation and formulae"
+    },
+    {
+      "id": "syl-24",
+      "grade": "Y9",
+      "subject": "English",
+      "topicCode": "2.2",
+      "topicName": "Common geographical terms"
+    },
+    {
+      "id": "syl-25",
+      "grade": "Y9",
+      "subject": "Science",
+      "topicCode": "7.1",
+      "topicName": "Genes and Inheritance"
+    },
+    {
+      "id": "syl-26",
+      "grade": "Y9",
+      "subject": "Maths",
+      "topicCode": "17.0",
+      "topicName": "Using Understanding and Strategies in Solving Problems"
+    },
+    {
+      "id": "syl-27",
+      "grade": "IGCSE",
+      "subject": "Biology",
+      "topicCode": "5.4",
+      "topicName": "Simple Cells"
+    },
+    {
+      "id": "syl-28",
+      "grade": "IGCSE",
+      "subject": "Physics",
+      "topicCode": "1.7",
+      "topicName": "Pressure"
+    },
+    {
+      "id": "syl-29",
+      "grade": "IGCSE",
+      "subject": "Add Math",
+      "topicCode": "Chapter 15",
+      "topicName": "Integration"
+    },
+    {
+      "id": "syl-30",
+      "grade": "IGCSE",
+      "subject": "Business",
+      "topicCode": "1.2",
+      "topicName": "Business Activity"
+    },
+    {
+      "id": "syl-31",
+      "grade": "IGCSE",
+      "subject": "Accounting",
+      "topicCode": "1.1",
+      "topicName": "The purpose of accounting"
+    }
+  ],
+  "orders": [],
+  "emails": [],
+  "teachers": [
+    {
+      "id": "t-1",
+      "name": "Ms Alia",
+      "email": "alialeong14@gmail.com"
+    },
+    {
+      "id": "t-2",
+      "name": "Sherline",
+      "email": "sherline@gmail.com"
+    },
+    {
+      "id": "t-3",
+      "name": "Jay Lee",
+      "email": "jayleewingwai.work@gmail.com"
+    },
+    {
+      "id": "t-4",
+      "name": "Suet Moon",
+      "email": "shuetmoon01@gmail.com"
+    },
+    {
+      "id": "t-5",
+      "name": "Valar",
+      "email": "valarmathyparamasuran@gmail.com"
+    },
+    {
+      "id": "t-6",
+      "name": "Grace",
+      "email": "zlingloh227@gmail.com"
+    },
+    {
+      "id": "t-7",
+      "name": "Thenmolly",
+      "email": "thenmolly53@gmail.com"
+    },
+    {
+      "id": "t-1780573566954",
+      "name": "Mr Edison",
+      "email": "mredison.work@gmail.com"
+    }
+  ]
+}
